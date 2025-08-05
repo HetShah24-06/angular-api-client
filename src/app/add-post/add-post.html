@@ -1,0 +1,11 @@
+<h2>Add New Post</h2>
+
+<form [formGroup]="postForm" (ngSubmit)="onSubmit()">
+  <label>Title:</label><br />
+  <input formControlName="title" /><br /><br />
+
+  <label>Body:</label><br />
+  <textarea formControlName="body"></textarea><br /><br />
+
+  <button type="submit" [disabled]="postForm.invalid">Submit</button>
+</form>
